@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base theme: a fully transparent / minimal XML theme.
+        All real theming is done via Jetpack Compose MaterialTheme in CinemaTheme.kt.
+        This XML theme only serves as the Activity window background before Compose renders.
+    -->
+    <style name="Theme.AppCinema" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

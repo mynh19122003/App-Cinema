@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CinéBook</string>
+    <string name="now_playing">Đang Chiếu</string>
+    <string name="upcoming">Sắp Chiếu</string>
+    <string name="book_ticket">Đặt Vé</string>
+    <string name="select_seat">Chọn Ghế</string>
+    <string name="confirm_booking">Xác Nhận Đặt Vé</string>
+    <string name="booking_success">Đặt Vé Thành Công!</string>
+    <string name="go_home">Về Trang Chủ</string>
+    <string name="select_showtime">Chọn Suất Chiếu</string>
+    <string name="rating">Đánh giá</string>
+    <string name="duration">Thời lượng</string>
+    <string name="director">Đạo diễn</string>
+    <string name="cast">Diễn viên</string>
+    <string name="description">Nội dung phim</string>
+    <string name="total_price">Tổng tiền</string>
+    <string name="booking_code">Mã đặt vé</string>
+    <string name="show_qr">Xuất trình mã này tại rạp</string>
+    <string name="sold_out">Hết vé</string>
+    <string name="max_seats">Tối đa 8 ghế mỗi lần đặt</string>
+</resources>

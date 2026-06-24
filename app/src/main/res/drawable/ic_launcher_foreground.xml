@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Movie ticket / film strip icon -->
+    <!-- Film frame outer -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,35 L78,35 Q80,35 80,37 L80,71 Q80,73 78,73 L30,73 Q28,73 28,71 L28,37 Q28,35 30,35 Z" />
+
+    <!-- Perforations left -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M28,41 L33,41 L33,45 L28,45 Z" />
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M28,51 L33,51 L33,55 L28,55 Z" />
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M28,61 L33,61 L33,65 L28,65 Z" />
+
+    <!-- Perforations right -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M75,41 L80,41 L80,45 L75,45 Z" />
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M75,51 L80,51 L80,55 L75,55 Z" />
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M75,61 L80,61 L80,65 L75,65 Z" />
+
+    <!-- Screen area inside film -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M35,40 L73,40 L73,68 L35,68 Z" />
+
+    <!-- Play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,49 L47,59 L60,54 Z" />
+
+    <!-- Star rating dots -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M48,74 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,74 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M60,74 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>
